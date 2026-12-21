@@ -1,14 +1,14 @@
 # RecoPS4
 
-**RecoPS4 (RecompStore PS4) is a homebrew app store for jailbroken PlayStation 4 consoles, in the spirit of [RecompStore](https://recompstore.com) for PS5.** It installs and updates native PS4 homebrew packages (games and recomps, emulators, apps and tools), checks GitHub releases for newer versions, launches what you installed and removes it again.
+**RecoPS4 is a homebrew launcher and store for jailbroken PlayStation 4 consoles, in the spirit of [RecompStore](https://recompstore.com) for PS5 and RecompLauncher for PC.** It installs and updates native PS4 homebrew packages (games and recomps, and emulators), checks GitHub releases for newer versions, launches what you installed and removes it again.
 
 **No game files are hosted here.** Each app is downloaded from its developer's own GitHub release, checked against GitHub's SHA-256 digest when one is published, and handed to the console's package installer.
 
-> **Repository note:** The source code for this PS4 app is on the developer's PC. This repository still holds the old RecompLauncher fork files. The PS4 app source will replace them soon.
+> **Repository note:** The source code for this PS4 app is on the developer's PC. This repository still holds the old RecompLauncher fork files. The PS4 source, with the RecoPS4 name and only the Games and Emulators tabs, will replace them soon.
 
 | | |
 |---|---|
-| Title | RecompStore PS4 |
+| Title | RecoPS4 |
 | Title ID | `RECM00001` |
 | Content ID | `IV0000-RECM00001_00-RECOMPSTORE00000` |
 | Version | 1.0.0 |
@@ -16,7 +16,7 @@
 
 ## What it does
 
-- **Games, Emulators, Apps and Tools tabs**, each with its own list from the catalog. The bundled catalog has 87 items: 21 games and recomps, 27 emulators, 22 apps and 17 tools. Each item was checked for a real `.pkg` release on GitHub.
+- **Games tab** with 21 games and recomps, and an **Emulators tab** with 27 emulators. Each item was checked for a real `.pkg` release on GitHub. Emulators need your own ROMs or game files and BIOS. Recomps and games need your own copy of the game.
 - **Item pages** with the summary, author, source repository, title ID, release version and an install, update or open button. Games that need your own copy show a **Your game files** step with copy instructions.
 - **Install and update** from GitHub releases: the store finds the newest release, picks the `.pkg` file, downloads it to `/data/RecompStorePS4/downloads`, checks the SHA-256 digest when one is published, and hands it to the console installer. Installs show up under **Notifications > Downloads** and then on the PS4 home screen.
 - **Install queue:** while one install runs, press Cross on more items to add them to the queue. The store downloads and installs them one by one. Cancelling the active download starts the next item.
@@ -30,7 +30,6 @@
 
 - A jailbroken PS4 with **GoldHEN 2.3 or newer**. The store leaves its sandbox with the GoldHEN SDK syscall, or with the Itemzflow credential helper as a fallback. Without these, the store can still browse the catalog, but installs and launches report that the console did not grant the rights.
 - A network connection (direct or through the console's proxy setting).
-- Emulators need your own ROMs or game files and BIOS. Recomps and games need your own copy of the game.
 
 ## Install
 
@@ -46,7 +45,7 @@ The package is fake-signed with the OpenOrbis toolchain, like every homebrew PKG
 
 | Screen | Buttons |
 |---|---|
-| Store tabs (Games, Emulators, Apps, Tools) | D-pad move, **Cross** open item, **L1 / R1** change tab |
+| Games and Emulators tabs | D-pad move, **Cross** open item, **L1 / R1** change tab |
 | Item page | **Cross** install / update / open (or cancel while downloading), **Square** delete or cancel download, **Circle** back |
 | Library | Up / Down select, **Cross** open, **Square** delete, **Triangle** check for updates |
 | Settings | Up / Down select, **Cross** run the action, **L1 / R1** change tab |
@@ -137,4 +136,4 @@ If an old catalog list still shows after an update, delete `/data/RecompStorePS4
 
 ## About
 
-RecoPS4 is a homebrew app store for jailbroken PS4 consoles, inspired by [RecompStore](https://recompstore.com) for PS5 by [Ripalda](https://github.com/elripalda). It is free software under the GPL-3.0-or-later ([LICENSE](LICENSE)). It isn't affiliated with or endorsed by Sony or any game's makers.
+RecoPS4 is a homebrew launcher and store for jailbroken PS4 consoles, inspired by [RecompStore](https://recompstore.com) for PS5 by [Ripalda](https://github.com/elripalda). It is free software under the GPL-3.0-or-later ([LICENSE](LICENSE)). It isn't affiliated with or endorsed by Sony or any game's makers.

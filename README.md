@@ -1,7 +1,11 @@
+# RecoPS4
+
+**RecoPS4 is a fork of [RecompLauncher](https://github.com/elripalda/RecompLauncher), the PC recomp launcher by [Ripalda](https://github.com/elripalda).**
+
 <p align="center"><img src="docs/images/banner.jpg" alt="RecompLauncher v0.95 Beta 1: every recomp, all in one place. Windows, macOS, Linux and Android." width="100%"></p>
 
 <p align="center">
-  <a href="https://github.com/elripalda/RecompLauncher/releases/latest"><b>Download the beta</b></a> ·
+  <a href="https://github.com/elripalda/RecompLauncher/releases/latest"><b>Download RecompLauncher (upstream)</b></a> ·
   <a href="https://recomplauncher.com">recomplauncher.com</a> ·
   <a href="https://discord.gg/FUzqGM2cvf">Discord</a>
 </p>
@@ -14,7 +18,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/elripalda/RecompLauncher/stargazers"><img src="https://img.shields.io/github/stars/elripalda/RecompLauncher?style=flat&color=34f2e8&label=Stars" alt="Stars"></a>
+  <a href="https://github.com/ThatGirlLeyley/RecoPS4/stargazers"><img src="https://img.shields.io/github/stars/ThatGirlLeyley/RecoPS4?style=flat&color=34f2e8&label=Stars" alt="Stars"></a>
   <a href="https://github.com/elripalda/RecompLauncher/releases"><img src="https://img.shields.io/github/downloads/elripalda/RecompLauncher/total?style=flat&color=34f2e8&label=Downloads" alt="Downloads"></a>
   <a href="https://github.com/elripalda/RecompLauncher/releases"><img src="https://img.shields.io/github/v/release/elripalda/RecompLauncher?include_prereleases&style=flat&color=34f2e8&label=Latest" alt="Latest version"></a>
 </p>
@@ -25,9 +29,9 @@
 
 ---
 
-RecompLauncher finds, installs, updates and plays PC recomps: native PC versions of console
-games, made by their developers from the original game. You bring your own copy of the game and
-the launcher sets it up.
+RecoPS4 is a fork of RecompLauncher. It finds, installs, updates and plays PC recomps: native PC
+versions of console games, made by their developers from the original game. You bring your own
+copy of the game and the launcher sets it up.
 
 ## What's in it
 
@@ -75,6 +79,8 @@ the launcher sets it up.
 
 ## Get it
 
+RecoPS4 has no builds of its own yet. The download links and release badges below go to the original RecompLauncher releases.
+
 Windows 10 or 11, 64-bit. Initial macOS support targets Apple Silicon: see the
 [Mac build and test-artifact instructions](docs/BUILDING.md#macos-initial-apple-silicon-support).
 Mac test builds support native Mac games packaged as ZIP, DMG, RAR or 7z and are not Apple-notarized releases. If macOS blocks the first launch because it cannot verify the developer, follow the [Mac first-launch steps](docs/TROUBLESHOOTING.md#macos-cannot-verify-the-developer).
@@ -91,12 +97,12 @@ and run it. While the beta is new, Windows may say "Windows protected your PC". 
 have the real one.
 
 In **Settings > General > When you close the window**, **Close to tray** controls whether
-closing the window keeps RecompLauncher in the system tray. Turn it off to exit the launcher
+closing the window keeps the launcher in the system tray. Turn it off to exit the launcher
 and its background work when you close the window. **Quit RecompLauncher** always exits.
 The setting is also available in Big Picture mode. It is off by default for new installations;
 existing saved choices are kept. Games already running keep playing.
 
-**Settings > General > Starting up > Start with your PC** starts RecompLauncher when you sign
+**Settings > General > Starting up > Start with your PC** starts the launcher when you sign
 in, waiting in the system tray. The entry goes in your system's own startup list (Startup apps
 on Windows, Autostart on KDE Plasma and GNOME, Login Items on a Mac), so you can turn it off
 there too. The Flatpak asks your desktop through its Background portal. On a Mac (macOS 13 or
@@ -104,14 +110,14 @@ newer) the window opens at login instead. It is off by default and also in Big P
 
 ## No game files
 
-RecompLauncher has no game files and never downloads any. Every recomp comes from its developer's
+RecoPS4 has no game files and never downloads any. Every recomp comes from its developer's
 GitHub, and you set it up with your own copy of the game.
 
 ## Found a bug? Have an idea?
 
 The quickest way is **Settings > Beta** in the launcher. It goes straight to the developer and can
 include your PC's details. You can also post in the [Discord](https://discord.gg/FUzqGM2cvf) or
-[open an issue](https://github.com/elripalda/RecompLauncher/issues/new/choose) here.
+[open an issue](https://github.com/ThatGirlLeyley/RecoPS4/issues/new/choose) here.
 
 If a game crashes, send the log from the crash screen. Every one helps.
 
@@ -129,13 +135,18 @@ The full source of the launcher is here: the Rust core in `src-tauri/` and the w
 can read exactly what it does, or build it yourself with the steps in
 [docs/BUILDING.md](docs/BUILDING.md). It's licensed under the GPL v3 ([LICENSE](LICENSE)).
 
-## Stars over time
+## ⭐ Star History
 
-<a href="https://star-history.com/#elripalda/RecompLauncher&Date"><img src="https://api.star-history.com/svg?repos=elripalda/RecompLauncher&type=Date&theme=dark" alt="RecompLauncher's stars over time" width="100%"></a>
+<a href="https://www.star-history.com/?repos=ThatGirlLeyley%2FRecoPS4&type=date&legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/RecoPS4&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=ThatGirlLeyley/RecoPS4&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=ThatGirlLeyley/RecoPS4&type=date&legend=top-left" />
+  </picture>
+</a>
 
 ## About
 
-Made by [Ripalda](https://github.com/elripalda). If you'd like to support it: [Ko-fi](https://ko-fi.com/recomp).
+RecompLauncher was made by [Ripalda](https://github.com/elripalda). RecoPS4 is a fork by [ThatGirlLeyley](https://github.com/ThatGirlLeyley). If you'd like to support the original project: [Ko-fi](https://ko-fi.com/recomp).
 
-RecompLauncher is free to download and use. It isn't affiliated with or endorsed by any game's
-makers or platform holders.
+RecoPS4 is based on RecompLauncher by Ripalda and is free to download and use. It isn't affiliated with or endorsed by any game's makers or platform holders.
